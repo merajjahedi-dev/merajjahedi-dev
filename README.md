@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Meraj 👋
 
-<!--
-**merajjahedi-dev/merajjahedi-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a vibe coder who loves turning ideas into working websites.
 
-Here are some ideas to get you started:
+## What I work with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- HTML
+- CSS
+- JavaScript
+
+## About me
+
+I build web projects by working closely with AI tools. I'm comfortable with HTML and CSS, and I'm still growing my JavaScript skills, learning a bit more with every project.
+
+## What I'm up to
+
+- Building and sharing my web projects here
+- Leveling up my JavaScript
+
+## Let's connect
+
+Feel free to follow me or check out my repositories. I'd love to hear your feedback!
